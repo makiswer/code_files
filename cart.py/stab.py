@@ -8,6 +8,10 @@
 Укажите наибольшее число, в результате обработки которого автомат выдаст число 153."""
 
 
-
+for i in range(9999, 1000, -1):
+    number = str(i)
+    oun_fo = number[0] + number[-1]
+    two_frie = number[1] + number(2)
+    print(oun_fo + two_frie)
 
 
