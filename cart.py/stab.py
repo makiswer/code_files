@@ -8,7 +8,7 @@
 Укажите наибольшее число, в результате обработки которого автомат выдаст число 153."""
 caunt = 9999
 
-while 153 != caunt :
+while  caunt > 1000:
     caunt -= 1
     number = str(caunt)
     oun = number[0]
