@@ -18,7 +18,7 @@ while  caunt > 1000:
     oun_1 = str(int(oun) + int(fo))
     twu_2 = str(int(twu) + int(frie))
     sum_1 = oun_1 + twu_2
-    if sum_1 == 153:
+    if sum_1 == 153 or sum_1 == 315:
         break
 print(sum_1)
 print(caunt)
