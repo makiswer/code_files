@@ -21,5 +21,5 @@ while  caunt > 1000:
     if sum_1 == 153:
         break
 print(sum_1)
-
+print(caunt)
 
