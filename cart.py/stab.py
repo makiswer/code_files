@@ -6,7 +6,7 @@
 Пример. Исходное число: 1235. Суммы: 1 + 5 = 6; 2 + 3 = 5. Результат: 65.
 
 Укажите наибольшее число, в результате обработки которого автомат выдаст число 153."""
-caunt = 9999
+caunt = 10000
 
 while  caunt > 1000:
     caunt -= 1
@@ -18,7 +18,7 @@ while  caunt > 1000:
     oun_1 = str(int(oun) + int(fo))
     twu_2 = str(int(twu) + int(frie))
     sum_1 = oun_1 + twu_2
-    if sum_1 == 153 or sum_1 == 315:
+    if sum_1 == "153":
         break
 print(sum_1)
 print(caunt)
