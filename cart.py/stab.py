@@ -6,12 +6,18 @@
 Пример. Исходное число: 1235. Суммы: 1 + 5 = 6; 2 + 3 = 5. Результат: 65.
 
 Укажите наибольшее число, в результате обработки которого автомат выдаст число 153."""
-caunt = 0
+caunt = 9999
 
-for i in range(9999, 1000, -1):
-    number = str(i)
-    caunt += 1
-    print(sum_1)
-    break
+while 153 != caunt :
+    caunt -= 1
+    number = str(caunt)
+    oun = number[0]
+    fo = number[3]
+    twu = number[1]
+    frie = number[2]
+    oun_1 = str(int(oun) + int(fo))
+    twu_2 = str(int(twu) + int(frie))
+    sum_1 = oun_1 + twu_2
+print(sum_1)
 
 
