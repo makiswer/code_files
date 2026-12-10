@@ -24,9 +24,9 @@ for caunt in range(1000, 9999):
 
     num = str(caunt)
 
-    a = int(num[0]) + int(num(1))
-    b = int(num[1]) + int(num(2))
-    c = int(num[2]) + int(num(3))
+    a = int(num[0]) + int(num[1])
+    b = int(num[1]) + int(num[2])
+    c = int(num[2]) + int(num[3])
 
     sor_num = str(sorted(a, b , c))
     sum_1 = sor_num[1] + sor_num[2]
