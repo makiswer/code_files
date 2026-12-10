@@ -20,18 +20,19 @@ while  caunt > 1000:
         break
 print(caunt)'''
 
-for caunt in range(1000, 9999):
-
+for caunt in range(1000, 10000):
     num = str(caunt)
 
     a = int(num[0]) + int(num[1])
     b = int(num[1]) + int(num[2])
     c = int(num[2]) + int(num[3])
 
-    sor_num = str(sorted([a, b , c]))
-    sum_1 = str(sor_num[1]) + str(sor_num[2])
-    if sum_1 == "169":
+    sor_num = sorted([a, b , c])
+    sum_1 = str(sor_num[2]) + str(sor_num[1])
+    
+    if sum_1 == "169":  
         break
+    
 print(num)
     
 
