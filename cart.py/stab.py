@@ -32,6 +32,6 @@ for caunt in range(1000, 9999):
     sum_1 = sor_num[1] + sor_num[2]
     if sum_1 == "169":
         break
-    print(num)
+print(num)
     
 
