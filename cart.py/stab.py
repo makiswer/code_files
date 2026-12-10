@@ -20,16 +20,14 @@ while  caunt > 1000:
         break
 print(caunt)'''
 
-caunt = 10000
-while caunt > 1000:
-    caunt -= 1
+for caunt in range(1000, 9999):
+
     num = str(caunt)
-    a = int(num[0]) + int(num[1])
-    b = int(num[1]) + int(num[2])
-    c = int(num[2]) + int(num[3])
-    a_b_c_min = str(min(a, b, c))
-    a_b_c = str(min(a, b, c)) + str(max(a, b, c))
-    if a_b_c == "169":
-        break
-print(caunt,)          
+
+    a = int(num[0]) + int(num(1))
+    b = int(num[1]) + int(num(2))
+    c = int(num[2]) + int(num(3))
+
+    sor_num = sorted(a, b , c)
+    
 
