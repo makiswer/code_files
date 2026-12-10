@@ -28,7 +28,7 @@ while caunt > 1000:
     b = int(num[1]) + int(num[2])
     c = int(num[2]) + int(num[3])
     a_b_c_min = str(min(a, b, c))
-    a_b_c = str(min(a, b, c) + max(a, b, c))
+    a_b_c = str(min(a, b, c)) + str(max(a, b, c))
     if a_b_c == "169":
         break
 print(caunt,)          
