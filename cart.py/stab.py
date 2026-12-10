@@ -29,12 +29,7 @@ while caunt > 1000:
     c = int(num[2]) + int(num[3])
     a_b_c_min = str(min(a, b, c))
     a_b_c = str(min(a, b, c) + max(a, b, c))
-    if a_b_c == "169" :
+    if a_b_c == "169":
         break
-print(caunt)          
-print(a) 
-print(b)   
-print(c)   
-print(a_b_c_min)   
-print(a_b_c)     
+print(caunt,)          
 
