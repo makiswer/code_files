@@ -24,10 +24,17 @@ caunt = 10000
 while caunt > 1000:
     caunt -= 1
     num = str(caunt)
-    a = int(num[0]) + int(num[-1])
-    b = int(num[0]) + int(num[1])
-    a_b = str(min(a, b)) + str(max(a, b))
-    if a_b == "15":
+    a = int(num[0]) + int(num[1])
+    b = int(num[1]) + int(num[2])
+    c = int(num[2]) + int(num[3])
+    a_b_c_min = str(min(a, b, c))
+    a_b_c = str(min(a, b, c) + max(a, b, c))
+    if a_b_c == "169":
         break
-print(caunt, a, b)          
+print(caunt)          
+print(a) 
+print(b)   
+print(c)   
+print(a_b_c_min)   
+print(a_b_c)     
 
